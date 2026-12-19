@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- M8AX Benchmark Cifras, de M8AX MvIiIaX The Algorithm Man -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.m8ax.cifras">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
+    <application android:label="M8AX Benchmark Cifras" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher_round" android:extractNativeLibs="true" android:allowBackup="true" android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen">
+        <meta-data android:name="author" android:value="M8AX MvIiIaX The Algorithm Man" />
+        <meta-data android:name="creator" android:value="M8AX MvIiIaX The Algorithm Man" />
+        <activity android:name=".MainActivity" android:exported="true" android:screenOrientation="sensorLandscape"
+            android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
