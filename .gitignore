@@ -1,0 +1,8 @@
+build/
+M8AX-Cifras/
+*.apk
+*.keystore
+*.jks
+*.p12
+LEEME-FIRMA*.txt
+clave*.txt
